@@ -5,6 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#f5f3ee" />
   <meta name="description" content="Portfólio de Elias Veloso: suporte de sistemas, desenvolvimento web e projetos acadêmicos." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:title" content="Elias Veloso — Portfólio" />
+  <meta property="og:description" content="Suporte de sistemas, desenvolvimento web e projetos de Elias Veloso." />
   <title>Elias Veloso — Portfólio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -12,6 +16,7 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
   <header class="site-header">
     <div class="header-inner">
       <a class="brand" href="#inicio" aria-label="Elias Veloso, início">
@@ -24,6 +29,7 @@
       <nav class="nav" id="site-nav" aria-label="Navegação principal">
         <a href="#sobre">Sobre</a>
         <a href="#experiencia">Experiência</a>
+        <a href="#habilidades">Tecnologias</a>
         <a href="#formacao">Formação</a>
         <a href="#projetos">Projetos</a>
         <a class="nav-contact" href="#contato">Vamos conversar <span aria-hidden="true">↗</span></a>
@@ -31,10 +37,10 @@
     </div>
   </header>
 
-  <main>
+  <main id="conteudo">
     <section class="hero section-shell" id="inicio" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="eyebrow-line"></span> PORTFÓLIO · 2026</p>
+        <p class="eyebrow"><span class="eyebrow-line"></span> PORTFÓLIO · <span id="portfolio-year">2026</span></p>
         <h1 id="hero-title">Tecnologia com<br /><span>propósito e cuidado.</span></h1>
         <p class="hero-intro">Olá, eu sou <strong>Elias Veloso</strong>. Estudante de Informática para Internet e estagiário em suporte de sistemas, interessado em criar soluções digitais úteis e bem pensadas.</p>
         <div class="hero-actions">
@@ -80,7 +86,7 @@
       <article class="experience-card">
         <div class="experience-meta"><span class="meta-index">01</span><span class="current-pill"><span></span> ATUAL</span></div>
         <div class="experience-main">
-          <p class="mono date">JAN. 2026 — ATUAL <span>·</span> 1 ANO EM JAN. 2027</p>
+          <p class="mono date">JAN. 2026 — ATUAL <span>·</span> <span id="internship-duration">QUASE 1 ANO</span></p>
           <h3>Estagiário em Suporte</h3>
           <p class="company">Ascont Sistemas <span>·</span> Fernandópolis, SP</p>
           <p class="experience-description">Apoio no atendimento aos clientes, suporte aos sistemas, manutenção de bancos de dados e colaboração com a equipe em processos ágeis.</p>
@@ -141,7 +147,7 @@
       <div class="projects-grid">
         <article class="project-card project-hospital">
           <div class="project-art hospital-art" aria-hidden="true"><span class="art-cross">+</span><span class="art-caption">GESTÃO EM SAÚDE<br />01 / JAVA · SPRING BOOT</span><span class="art-orbit"></span></div>
-          <div class="project-info"><p class="mono project-index">PROJETO ACADÊMICO · 01</p><h3>Sistema Hospitalar</h3><p>Sistema para organização e gerenciamento de informações de hospitais e clínicas, desenvolvido em colaboração com Arthur Francisco.</p><div class="tag-list"><span>Java</span><span>Spring Boot</span><span>PostgreSQL</span></div></div>
+          <div class="project-info"><p class="mono project-index">PROJETO ACADÊMICO · 01</p><h3>Sistema Hospitalar</h3><p>Aplicação acadêmica desenvolvida com Arthur Francisco. Reúne cadastros, consultas, internações e gestão de leitos para estudo de fluxos hospitalares.</p><div class="tag-list"><span>Java</span><span>Spring Boot</span><span>PostgreSQL</span></div><a class="project-link" href="https://github.com/EliasVelos/Hospital-ERP" target="_blank" rel="noopener noreferrer">Ver código no GitHub <span aria-hidden="true">↗</span></a></div>
         </article>
         <article class="project-card project-profile">
           <div class="project-art profile-art"><img src="img/Perfil.png" alt="Prévia do projeto de perfil para rede social" loading="lazy" /><span class="art-caption">PERFIL SOCIAL<br />02 / MOBILE</span></div>
