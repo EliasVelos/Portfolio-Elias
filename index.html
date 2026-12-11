@@ -2,254 +2,168 @@
 <html lang="pt-BR">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Elias | Portfólio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f5f3ee" />
+  <meta name="description" content="Portfólio de Elias Veloso: suporte de sistemas, desenvolvimento web e projetos acadêmicos." />
+  <title>Elias Veloso — Portfólio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <header class="site-header">
     <div class="header-inner">
-      <div class="brand">
-        <img class="profile-img" src="img/El.png" alt="Foto de perfil" />
-        <div class="name-title">
-          <h1>Elias de Oliveira Veloso da Silva</h1>
-          <p>Desenvolvedor Full Stack | Mobile | UI/UX</p>
-        </div>
-      </div>
-
-      <nav class="nav">
-        <a href="#about">Sobre</a>
-        <a href="#skills">Habilidades</a>
-        <a href="#experience">Experiência</a>
-        <a href="#projects">Projetos</a>
-        <a href="#contact">Contato</a>
+      <a class="brand" href="#inicio" aria-label="Elias Veloso, início">
+        <span class="brand-mark">EV</span>
+        <span class="brand-name">Elias Veloso<span class="brand-dot">.</span></span>
+      </a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menu">
+        <span></span><span></span>
+      </button>
+      <nav class="nav" id="site-nav" aria-label="Navegação principal">
+        <a href="#sobre">Sobre</a>
+        <a href="#experiencia">Experiência</a>
+        <a href="#formacao">Formação</a>
+        <a href="#projetos">Projetos</a>
+        <a class="nav-contact" href="#contato">Vamos conversar <span aria-hidden="true">↗</span></a>
       </nav>
     </div>
   </header>
 
-    <main>
-        <section id="about" class="container section">
-        <h2>Sobre</h2>
-        <p>
-            Olá! Sou <strong>Elias Veloso</strong>, desenvolvedor full stack com paixão por criar soluções inovadoras. Com mais de 2 anos de experiência em desenvolvimento web e mobile, trabalho com Java, React/React Native, construindo aplicações completas com atenção à usabilidade e performance, aluno do curso técnico de Informática para Internet e formado no curso de técnico em Contabilidade.
-        </p>
-        
-        <div class="stats-grid">
-            <div class="stat-card">
-            <i class="fas fa-code stat-icon"></i>
-            <div class="stat-number">2+</div>
-            <div class="stat-label">Anos</div>
-            </div>
-            <div class="stat-card">
-            <i class="fas fa-project-diagram stat-icon"></i>
-            <div class="stat-number">5+</div>
-            <div class="stat-label">Projetos</div>
-            </div>
-            <div class="stat-card">
-            <i class="fas fa-users stat-icon"></i>
-            <div class="stat-number">7+</div>
-            <div class="stat-label">Clientes</div>
-            </div>
-            <div class="stat-card">
-            <i class="fas fa-trophy stat-icon"></i>
-            <div class="stat-number">7+</div>
-            <div class="stat-label">Certificado</div>
-            </div>
+  <main>
+    <section class="hero section-shell" id="inicio" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> PORTFÓLIO · 2026</p>
+        <h1 id="hero-title">Tecnologia com<br /><span>propósito e cuidado.</span></h1>
+        <p class="hero-intro">Olá, eu sou <strong>Elias Veloso</strong>. Estudante de Informática para Internet e estagiário em suporte de sistemas, interessado em criar soluções digitais úteis e bem pensadas.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#projetos">Conheça meu trabalho <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="mailto:elias.veloso0231@gmail.com">Entre em contato <span aria-hidden="true">↗</span></a>
         </div>
-        
-        <ul class="meta">
-            <li><i class="fas fa-map-marker-alt"></i> Macedônia, SP</li>
-            <li><i class="fas fa-envelope"></i> <a href="mailto:elias.silva210@etec.sp.gov.br">elias.veloso0231@gmail.com</a></li>
-            <li><i class="fas fa-phone-alt"></i> (19) 99892-1563</li>
-        </ul>
-        </section>
-
-        <section id="skills" class="container section">
-        <h2>Habilidades</h2>
-        <div class="skills-grid">
-            <div class="skill">
-            <h3>Frontend</h3>
-            <p>React, Next.js, Tailwind, HTML5, CSS3, JavaScript</p>
-            <div class="skill-tags">
-                <span class="skill-tag">SPA</span>
-                <span class="skill-tag">PWA</span>
-            </div>
-            </div>
-            <div class="skill">
-            <h3>Backend</h3>
-            <p>Java, Spring Boot, Node.js, APIs REST, Python</p>
-            <div class="skill-tags">
-                <span class="skill-tag">JWT</span>
-                <span class="skill-tag">OAuth2</span>
-            </div>
-            </div>
-            <div class="skill">
-            <h3>Mobile</h3>
-            <p>React Native, Expo, Kotlin (básico)</p>
-            <div class="skill-tags">
-                <span class="skill-tag">iOS</span>
-                <span class="skill-tag">Android</span>
-            </div>
-            </div>
-            <div class="skill">
-            <h3>Banco de Dados</h3>
-            <p>MySQL, PostgreSQL, MongoDB, Firebase</p>
-            <div class="skill-tags">
-                <span class="skill-tag">SQL</span>
-                <span class="skill-tag">NoSQL</span>
-            </div>
-            </div>
-            <div class="skill">
-            <h3>DevOps</h3>
-            <p>Git, Docker, AWS, Vercel, CI/CD</p>
-            <div class="skill-tags">
-                <span class="skill-tag">Git Flow</span>
-                <span class="skill-tag">Scrum</span>
-            </div>
-            </div>
-            <div class="skill">
-            <h3>Design</h3>
-            <p>Figma, UI/UX, Prototipagem</p>
-            <div class="skill-tags">
-                <span class="skill-tag">Wireframe</span>
-                <span class="skill-tag">Design System</span>
-            </div>
-            </div>
+        <div class="hero-footnote"><span class="availability-dot"></span> Estagiário na Ascont Sistemas <span class="footnote-divider">/</span> Fernandópolis, SP</div>
+      </div>
+      <div class="hero-visual">
+        <div class="portrait-frame">
+          <img src="img/El.png" alt="Elias Veloso" fetchpriority="high" />
+          <div class="portrait-label"><span>ELIAS VELOSO</span><span>SUPORTE &amp; DESENVOLVIMENTO</span></div>
         </div>
-        </section>
+        <div class="orbit-note" aria-hidden="true"><span>01</span><span>em evolução<br />constante</span></div>
+        <span class="visual-spark" aria-hidden="true">✳</span>
+      </div>
+      <a class="scroll-cue" href="#sobre"><span>ROLE PARA EXPLORAR</span><span aria-hidden="true">↓</span></a>
+    </section>
 
-        <section id="experience" class="container section">
-        <h2>Experiência</h2>
-            <div class="timeline">
-
-                <div class="timeline-item">
-                <div class="timeline-date">Presente</div>
-                <div class="timeline-content">
-                    <h3>Estagiário em Suporte</h3>
-                    <h4>Ascont Sistemas · Fernandópolis, SP</h4>
-                    <p>Auxílio no suporte, ajuda aos clientes, manutenção de bancos de dados e metodologias ágeis.</p>
-                </div>
-                </div>
-            
-                <div class="timeline-item">
-                <div class="timeline-date">2025 - Presente</div>
-                <div class="timeline-content">
-                    <h3>Desenvolvedor</h3>
-                    <h4>Trabalhos Escolares</h4>
-                    <p>Desenvolvimento de aplicações web e mobile, APIs REST com Spring Boot e React/React Native.</p>
-                </div>
-                </div>
-        
+    <section class="about section-shell section-pad" id="sobre" aria-labelledby="about-title">
+      <div class="section-heading">
+        <p class="eyebrow"><span class="eyebrow-line"></span> 01 / SOBRE MIM</p>
+        <h2 id="about-title">Curiosidade para aprender.<br /><span>Compromisso para entregar.</span></h2>
+      </div>
+      <div class="about-grid">
+        <p class="about-lead">Atuo com suporte a clientes e sistemas enquanto aprofundo meus conhecimentos em desenvolvimento web e mobile.</p>
+        <div class="about-detail">
+          <p>Minha experiência na Ascont Sistemas combina atendimento, apoio na manutenção de bancos de dados e trabalho com metodologias ágeis. Na formação técnica, transformo aprendizado em projetos e gosto de acompanhar cada etapa — da ideia à solução.</p>
+          <ul class="quick-facts">
+            <li><span>01</span> Base em suporte de sistemas</li>
+            <li><span>02</span> Formação técnica em tecnologia</li>
+            <li><span>03</span> Interesse em web e mobile</li>
+          </ul>
         </div>
-        </section>
+      </div>
+    </section>
 
-        <section id="education" class="container section">
-        <h2>Formação</h2>
-        <div class="education-grid">
-            <div class="edu-card">
-            <i class="fas fa-graduation-cap"></i>
-            <h3>Ensino Médio com Habilitação Profissional de Técnico em Informática para Internet</h3>
-            <p class="institution">ETEC</p>
-            <p class="date">2024 - 2026</p>
-            </div>
-            
-            <div class="edu-card">
-            <i class="fas fa-certificate"></i>
-            <h3>Técnico em Contabilidade</h3>
-            <p class="institution">ETEC</p>
-            <p class="date">2025</p>
-            </div>
+    <section class="experience section-shell section-pad" id="experiencia" aria-labelledby="experience-title">
+      <div class="section-heading section-heading-row">
+        <div><p class="eyebrow"><span class="eyebrow-line"></span> 02 / TRAJETÓRIA</p><h2 id="experience-title">Experiência</h2></div>
+        <p class="section-aside">Aprendizado contínuo<br />no dia a dia de trabalho.</p>
+      </div>
+      <article class="experience-card">
+        <div class="experience-meta"><span class="meta-index">01</span><span class="current-pill"><span></span> ATUAL</span></div>
+        <div class="experience-main">
+          <p class="mono date">JAN. 2026 — ATUAL <span>·</span> 1 ANO EM JAN. 2027</p>
+          <h3>Estagiário em Suporte</h3>
+          <p class="company">Ascont Sistemas <span>·</span> Fernandópolis, SP</p>
+          <p class="experience-description">Apoio no atendimento aos clientes, suporte aos sistemas, manutenção de bancos de dados e colaboração com a equipe em processos ágeis.</p>
+          <div class="tag-list"><span>Suporte ao cliente</span><span>Sistemas</span><span>Banco de dados</span><span>Agilidade</span></div>
         </div>
-        </section>
+        <div class="experience-mark" aria-hidden="true">A<span>.</span></div>
+      </article>
+      <article class="experience-card secondary-experience">
+        <div class="experience-meta"><span class="meta-index">02</span><span class="project-type">PROJETOS ACADÊMICOS</span></div>
+        <div class="experience-main">
+          <p class="mono date">2025 — ATUAL</p>
+          <h3>Desenvolvimento de aplicações</h3>
+          <p class="company">Projetos de estudo</p>
+          <p class="experience-description">Criação de aplicações web e mobile e desenvolvimento de APIs REST como parte da formação e de projetos colaborativos.</p>
+        </div>
+        <span class="experience-arrow" aria-hidden="true">↗</span>
+      </article>
+    </section>
 
-        <section id="projects" class="container section">
-        <h2>Projetos</h2>
+    <section class="skills section-shell section-pad" id="habilidades" aria-labelledby="skills-title">
+      <div class="section-heading section-heading-row">
+        <div><p class="eyebrow"><span class="eyebrow-line"></span> 03 / FERRAMENTAS</p><h2 id="skills-title">Tecnologias</h2></div>
+        <p class="section-aside">Conhecimentos aplicados em estudos<br />e projetos pessoais e acadêmicos.</p>
+      </div>
+      <div class="skills-layout">
+        <div class="skill-group"><span class="skill-number">01</span><div><h3>Desenvolvimento</h3><div class="tag-list"><span>Java</span><span>Spring Boot</span><span>JavaScript</span><span>HTML</span><span>CSS</span><span>React</span><span>Next.js</span><span>Node.js</span><span>Python</span></div></div></div>
+        <div class="skill-group"><span class="skill-number">02</span><div><h3>Mobile &amp; interface</h3><div class="tag-list"><span>React Native</span><span>Expo</span><span>Kotlin · básico</span><span>Figma</span><span>UI/UX</span><span>Prototipagem</span></div></div></div>
+        <div class="skill-group"><span class="skill-number">03</span><div><h3>Dados &amp; ferramentas</h3><div class="tag-list"><span>MySQL</span><span>PostgreSQL</span><span>MongoDB</span><span>Firebase</span><span>Git</span><span>Docker</span><span>AWS</span><span>Vercel</span></div></div></div>
+      </div>
+    </section>
 
-        <article class="project">
-            <div class="project-info">
-            <h3 class="project-title">Sistema Hospitalar</h3>
-            <p class="project-desc">Este é um sistema especializado no controle e gerenciamento de informações para hospitais e clínicas, desenvolvido por Arthur Francisco e Elias Veloso.</p>
-            <div class="project-tags">
-                <span>Java</span>
-                <span>Spring Boot</span>
-                <span>PostgreSQL</span>
-            </div>
-            <div class="project-links">
-                <a href="#"><i class="fas fa-external-link-alt"></i> Demo</a>
-                <a href="#"><i class="fab fa-github"></i> Código</a>
-            </div>
-            </div>
-            <div class="project-thumb">
-            <img src="img/Logo.png" alt="Projeto Hospitalar.">
-            </div>
+    <section class="education section-shell section-pad" id="formacao" aria-labelledby="education-title">
+      <div class="section-heading section-heading-row">
+        <div><p class="eyebrow"><span class="eyebrow-line"></span> 04 / FORMAÇÃO</p><h2 id="education-title">Aprendizado em construção</h2></div>
+        <p class="section-aside">Conhecimento técnico<br />com aplicação prática.</p>
+      </div>
+      <div class="education-grid">
+        <article class="education-card">
+          <span class="education-index">01 / 2024—2026</span>
+          <span class="education-icon" aria-hidden="true">↗</span>
+          <h3>Ensino Médio com Habilitação Profissional em Informática para Internet</h3>
+          <p>ETEC</p>
         </article>
-        
-        <article class="project">
-            <div class="project-info">
-            <h3 class="project-title">Projeto - Perfil Rede Social</h3>
-            <p class="project-desc">Projeto de um perfil de rede social do aluno, com informações simples.</p>
-            <div class="project-tags">
-                <span>React Native</span>
-                <span>Expo</span>
-                <span>Node.js</span>
-            </div>
-            <div class="project-links">
-                <a href="#"><i class="fas fa-external-link-alt"></i> Demo</a>
-                <a href="#"><i class="fab fa-github"></i> Código</a>
-            </div>
-            </div>
-            <div class="project-thumb">
-            <img src="img/Perfil.png" alt="Projeto Perfil de Rede Social.">
-            </div>
+        <article class="education-card">
+          <span class="education-index">02 / 2025</span>
+          <span class="education-icon" aria-hidden="true">↗</span>
+          <h3>Técnico em Contabilidade</h3>
+          <p>ETEC <span>·</span> Formação concluída</p>
         </article>
-        </section>
+      </div>
+    </section>
 
-        <section id="contact" class="container section">
-        <h2>Contato</h2>
-        <p>Disponível para novos projetos e oportunidades!</p>
+    <section class="projects section-shell section-pad" id="projetos" aria-labelledby="projects-title">
+      <div class="section-heading section-heading-row">
+        <div><p class="eyebrow"><span class="eyebrow-line"></span> 05 / PROJETOS</p><h2 id="projects-title">Feito para aprender fazendo.</h2></div>
+        <a class="text-link" href="https://github.com/EliasVelos" target="_blank" rel="noreferrer">Meu GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="projects-grid">
+        <article class="project-card project-hospital">
+          <div class="project-art hospital-art" aria-hidden="true"><span class="art-cross">+</span><span class="art-caption">GESTÃO EM SAÚDE<br />01 / JAVA · SPRING BOOT</span><span class="art-orbit"></span></div>
+          <div class="project-info"><p class="mono project-index">PROJETO ACADÊMICO · 01</p><h3>Sistema Hospitalar</h3><p>Sistema para organização e gerenciamento de informações de hospitais e clínicas, desenvolvido em colaboração com Arthur Francisco.</p><div class="tag-list"><span>Java</span><span>Spring Boot</span><span>PostgreSQL</span></div></div>
+        </article>
+        <article class="project-card project-profile">
+          <div class="project-art profile-art"><img src="img/Perfil.png" alt="Prévia do projeto de perfil para rede social" loading="lazy" /><span class="art-caption">PERFIL SOCIAL<br />02 / MOBILE</span></div>
+          <div class="project-info"><p class="mono project-index">PROJETO ACADÊMICO · 02</p><h3>Perfil de rede social</h3><p>Interface de perfil com informações pessoais, desenvolvida como exercício de construção de uma experiência mobile.</p><div class="tag-list"><span>React Native</span><span>Expo</span><span>Node.js</span></div></div>
+        </article>
+      </div>
+    </section>
 
-        <div class="contact-cards">
-            <div class="card">
-            <i class="fas fa-envelope"></i>
-            <h4>Email</h4>
-            <a href="mailto:elias.veloso0231@gmail.com">elias.veloso0231@gmail.com</a>
-            </div>
-            <div class="card">
-            <i class="fab fa-linkedin"></i>
-            <h4>LinkedIn</h4>
-            <a href="#">linkedin.com/in/eliasveloso</a>
-            </div>
-            <div class="card">
-            <i class="fab fa-github"></i>
-            <h4>GitHub</h4>
-            <a href="https://github.com/EliasVelos">github.com/EliasVelos</a>
-            </div>
-            <div class="card">
-            <i class="fab fa-whatsapp"></i>
-            <h4>WhatsApp</h4>
-            <a href="#">(19) 99892-1563</a>
-            </div>
+    <section class="contact section-shell" id="contato" aria-labelledby="contact-title">
+      <div class="contact-inner">
+        <div><p class="eyebrow"><span class="eyebrow-line"></span> 06 / CONTATO</p><h2 id="contact-title">Vamos construir<br /><span>algo interessante?</span></h2><p class="contact-copy">Estou aberto a conversas, aprendizados e novas oportunidades.</p></div>
+        <div class="contact-links">
+          <a class="contact-link" href="mailto:elias.veloso0231@gmail.com"><span class="contact-label">EMAIL</span><span>elias.veloso0231@gmail.com</span><span class="contact-arrow">↗</span></a>
+          <a class="contact-link" href="https://wa.me/5519998921563" target="_blank" rel="noreferrer"><span class="contact-label">WHATSAPP</span><span>(19) 99892-1563</span><span class="contact-arrow">↗</span></a>
+          <a class="contact-link" href="https://github.com/EliasVelos" target="_blank" rel="noreferrer"><span class="contact-label">GITHUB</span><span>github.com/EliasVelos</span><span class="contact-arrow">↗</span></a>
+          <a class="contact-link" href="https://www.linkedin.com/in/eliasveloso" target="_blank" rel="noreferrer"><span class="contact-label">LINKEDIN</span><span>linkedin.com/in/eliasveloso</span><span class="contact-arrow">↗</span></a>
         </div>
-        </section>
-    </main>
+      </div>
+    </section>
+  </main>
 
-    <footer class="site-footer">
-        <div class="social-links">
-        <a href="#"><i class="fab fa-github"></i></a>
-        <a href="#"><i class="fab fa-linkedin"></i></a>
-        <a href="#"><i class="fab fa-instagram"></i></a>
-        </div>
-        <p>© <span id="year"></span> Elias de Oliveira Veloso da Silva</p>
-    </footer>
-
-    <button class="back-to-top" id="backToTop">
-        <i class="fas fa-arrow-up"></i>
-    </button>
-
-    <script src="script.js"></script>
+  <footer class="site-footer section-shell"><a class="brand" href="#inicio"><span class="brand-mark">EV</span><span class="brand-name">Elias Veloso<span class="brand-dot">.</span></span></a><p>Feito com intenção <span aria-hidden="true">✳</span> <span id="year">2026</span></p><a class="back-top" href="#inicio">VOLTAR AO TOPO ↑</a></footer>
+  <script src="script.js"></script>
 </body>
 </html>
